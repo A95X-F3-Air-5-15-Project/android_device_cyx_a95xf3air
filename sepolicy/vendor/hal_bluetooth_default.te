@@ -5,3 +5,7 @@ allow hal_bluetooth_default sysfs_bt_power:file w_file_perms;
 
 # Bluetooth wake-up configuration for the AOCPU
 allow hal_bluetooth_default ree2aocpu_device:chr_file rw_file_perms;
+
+# persist.vendor.libbt_vendor comes from the shared amlogic policy as a
+# vendor_platform_prop, so the DroidLogic HAL needs access to that type too
+set_prop(hal_bluetooth_default, vendor_platform_prop)
