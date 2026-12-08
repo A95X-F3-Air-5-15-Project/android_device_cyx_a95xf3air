@@ -29,3 +29,5 @@ ro.soc.model=AMLS905X3
 ## Wi-Fi
 # Lets init.amlogic.wifi.rc pick p2p0 as the Wi-Fi Direct interface
 vendor.wifi_name=mtk
+# C2: вендорный HAL пишет info через ALOGE
+vendor.media.c2.loglevels=0
