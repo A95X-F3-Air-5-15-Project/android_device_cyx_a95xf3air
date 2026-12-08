@@ -2,4 +2,3 @@ genfscon sysfs /module/amlogic_wireless/parameters/btpower_evt    u:object_r:sys
 
 # Wakeup sources of the board, read by system_suspend
 genfscon sysfs /devices/platform/ffe03000.sdio/mmc_host/mmc2/mmc2:0001/mmc2:0001:1/wakeup    u:object_r:sysfs_wakeup:s0
-genfscon sysfs /devices/platform/wifi/wakeup    u:object_r:sysfs_wakeup:s0
